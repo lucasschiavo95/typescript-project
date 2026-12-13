@@ -1,0 +1,31 @@
+{
+  "allow": {
+    "vite": [
+      "6.4.1"
+    ],
+    "esbuild": [
+      "0.25.3"
+    ],
+    "typescript": [
+      "5.8.3"
+    ],
+    "es-module-lexer": [
+      "1.7.0"
+    ],
+    "jsdom": [
+      "26.1.0"
+    ],
+    "rollup": [
+      "4.60.1"
+    ],
+    "tinypool": [
+      "1.0.2"
+    ],
+    "why-is-node-running": [
+      "2.3.0"
+    ],
+    "fsevents": [
+      "2.3.3"
+    ]
+  }
+}
